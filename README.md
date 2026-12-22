@@ -53,7 +53,7 @@ npm run build
 
 ## 🌐 دموی زنده
 
-[لینک GitHub Pages را پس از فعال‌سازی اینجا قرار دهید]
+(https://alizahedian.github.io/todo-list-project/)
 
 ## 👤 نویسنده
 
