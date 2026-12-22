@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@import 'tailwindcss';
+@plugin 'tailwind-scrollbar';
+
+
+@font-face {
+    font-family: "Yekan";
+    src: url(/src/font/Yekan.ttf);
+}
+
+*{ 
+    padding: 0;
+    margin: 0;
+    direction: rtl;
+    font-family: "Yekan";
+}
+
+
+:root {
+  --text: 59 130 246;
+  --border: 59 130 246;
+  --bg: 59 130 246;
+  --lite-border: 47 197 253 ;
+  --lite-bg: 47 197 253 ;
+  color-scheme: light;
+}
+
+.dark {
+  --text: 239 68 68;
+  --border: 239 68 68;
+  --bg: 239 68 68;
+  --lite-border: 252 165 165;
+  --lite-bg: 252 165 165;
+  color-scheme: dark;
+}

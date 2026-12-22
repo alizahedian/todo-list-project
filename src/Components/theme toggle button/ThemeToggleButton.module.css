@@ -1,0 +1,51 @@
+.toggle {
+  @apply relative inline-flex items-center
+    w-16 h-9 rounded-full border-2 cursor-pointer select-none
+    transition-colors duration-300 ease-in-out
+    border-[rgb(var(--border))] bg-[rgb(var(--bg)/0.12)] outline-none overflow-hidden;
+}
+
+.toggle:hover {
+  @apply bg-[rgb(var(--bg)/0.2)];
+}
+
+.knob {
+  @apply absolute left-1 top-1/2 w-7 h-7 rounded-full shadow-md
+    flex items-center justify-center
+    transition-transform duration-300 ease-in-out
+    bg-[rgb(var(--bg))];
+  transform: translateY(-50%);
+  will-change: transform;
+}
+
+
+.knobDark {
+  transform: translate(24px, -50%);
+}
+
+.knobIcon {
+  @apply text-[13px] leading-none text-white;
+  transform-origin: center;
+}
+:global(.dark) .knobIcon {
+  color: #111111;
+}
+
+.iconAnimate {
+  animation: iconSwap 320ms ease;
+}
+
+@keyframes iconSwap {
+  0% {
+    opacity: 0.2;
+    transform: rotate(-70deg) scale(0.72);
+  }
+  55% {
+    opacity: 1;
+    transform: rotate(10deg) scale(1.08);
+  }
+  100% {
+    opacity: 1;
+    transform: rotate(0deg) scale(1);
+  }
+}

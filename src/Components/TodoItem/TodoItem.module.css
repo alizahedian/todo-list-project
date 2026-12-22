@@ -1,0 +1,119 @@
+.todoItem {
+  @apply text-right relative border-t-2 border-[rgb(var(--border))] pl-2 flex items-center w-full overflow-hidden;
+}
+
+.todoItem:first-child {
+  @apply border-t-transparent;
+}
+
+.todoTextContainer {
+  @apply flex items-center transition-transform duration-150 ease-in-out w-full min-w-0 pr-6;
+}
+
+.todoText {
+  @apply p-2 text-justify text-[rgb(var(--text))] break-words grow min-w-0 leading-6;
+}
+
+.todoTextInner {
+  position: relative;
+  display: inline;
+  color: rgb(var(--text));
+  transition: color 280ms ease, background-size 1000ms ease;
+  word-break: break-word;
+  overflow-wrap: break-word;
+  background-image: linear-gradient(to left, rgb(var(--text)), rgb(var(--text)));
+  background-repeat: no-repeat;
+  background-position: right 52%;
+  background-size: 0% 2px;
+}
+
+.doneLine{
+  color: rgb(var(--text) / 0.5);
+  background-size: 100% 2px;
+}
+
+.moving {
+  @apply -translate-x-8;
+}
+
+.overflowIcon {
+  @apply absolute flex justify-center items-center leading-none text-center pb-[7px]
+    w-6 h-6 text-[18px] font-bold rotate-90 select-none rounded-full
+    top-1/2 -translate-y-1/2 text-[rgb(var(--text))];
+}
+
+.overflowIcon:hover {
+  @apply cursor-pointer bg-[rgb(var(--bg)/0.3)];
+}
+
+.editingContainer {
+  @apply absolute w-[20px] h-[20px] right-1 top-1/2 -translate-y-1/2 z-20;
+}
+
+.editingIcons {
+  @apply absolute text-xl transition-colors duration-200 text-[rgb(var(--text))];
+}
+
+.editingIcons:hover {
+  @apply cursor-pointer opacity-80;
+}
+
+.pencil {
+  @apply mr-0;
+}
+
+.trashCan {
+  @apply mr-7;
+}
+
+.editWrapper {
+  @apply flex items-center w-full min-w-0;
+}
+
+.editInput {
+  @apply grow outline-none p-2 leading-6 resize-none overflow-hidden box-border min-w-[96%] bg-transparent text-[rgb(var(--text))];
+}
+
+.checkMarkContainer {
+  @apply shrink-0 text-center;
+}
+
+.checkMark {
+  @apply flex items-center justify-center leading-none text-center
+    w-7 h-7 text-[18px] font-bold select-none rounded-full border
+    border-[rgb(var(--border))] text-[rgb(var(--text))]
+    transition-colors duration-500;
+}
+
+.checkMark:hover {
+  @apply bg-[rgb(var(--bg))] text-white dark:text-black cursor-pointer;
+}
+
+.checkItemContainer {
+  @apply flex justify-center items-center
+    w-6 h-6 border-2 rounded-md
+    border-[rgb(var(--border))] shrink-0 cursor-pointer;
+}
+
+.checkSvg{
+  @apply w-4
+  h-4
+  block;
+}
+
+.checkPath{
+  fill: none;
+  stroke: rgb(var(--text));
+  stroke-width: 4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 100;
+  stroke-dashoffset: 100;
+  transition: stroke-dashoffset 0.4s ease-out, opacity 0.2s;
+  opacity: 0;
+}
+
+.checkPathDone{
+  stroke-dashoffset: 0;
+  opacity: 1;
+}

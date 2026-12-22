@@ -1,0 +1,27 @@
+.container{
+    @apply flex
+    min-w-full
+    items-center
+    justify-center
+    min-h-screen
+    dark:bg-black;
+}
+
+.itemContainer{
+    @apply w-full
+    md:w-[75vw]
+    lg:w-[50vw]
+    text-center;
+}
+
+.titr{
+    @apply text-center
+    text-[2rem]
+    text-[rgb(var(--text))]
+    mb-3;
+}
+
+.toggleContainer{
+    @apply absolute
+    top-10;
+}

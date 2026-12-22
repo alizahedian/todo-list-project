@@ -1,0 +1,56 @@
+.inputWrapper {
+    @apply flex 
+    w-[80vw]
+    md:w-[60vw] 
+    lg:w-[45vw]
+    mx-auto
+    justify-center;
+}
+
+.inputWrapper:focus-within{
+
+    & .textInput{
+            @apply border-[rgb(var(--border))];
+    }
+
+    & .addButton{
+            @apply bg-[rgb(var(--bg))]
+         border-b-[rgb(var(--border))];
+    }
+}
+
+.textInput{
+    @apply w-full
+    border-[3px]
+    border-[rgb(var(--lite-border))]
+    outline-none    
+    rounded-l-[15px]
+    text-[18px]
+    p-1.5
+    dark:bg-black
+    dark:text-white;
+
+    &::placeholder{
+        @apply text-[14px]
+        dark:text-white;
+    }
+}
+
+.addButton{
+    @apply bg-[rgb(var(--lite-bg))]
+    text-white
+    dark:text-black
+    text-[18px]
+    p-2
+    border-b-[2px]
+    border-[rgb(var(--lite-border))]
+    rounded-r-[12px]
+    rounded-l-none
+    whitespace-nowrap;
+
+    &:hover{
+        @apply cursor-pointer
+        bg-[rgb(var(--bg))]
+        border-b-[rgb(var(--bg))];
+    }
+}

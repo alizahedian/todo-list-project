@@ -1,0 +1,17 @@
+.itemsList{
+    @apply block
+    mt-10 
+    w-[80vw]
+    md:w-[60vw] 
+    lg:w-[45vw]
+    mx-auto
+    border-[2px]
+    border-[rgb(var(--border))]
+    rounded-[15px]
+    max-h-[calc(70vh-100px)]
+    overflow-y-auto
+    overflow-x-hidden
+    [scrollbar-width:none]
+    [-ms-overflow-style:none]
+    [&::-webkit-scrollbar]:hidden;
+}
